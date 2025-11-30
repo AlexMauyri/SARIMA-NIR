@@ -1,0 +1,7 @@
+.ipynb_checkpoints
+work
+ARIMA-model.joblib
+SARIMA-model.joblib
+SBER_150901_200831.csv
+test_and_forecast_plot.png
+time_series_plot.png
